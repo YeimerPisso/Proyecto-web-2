@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- BLOQUE 1: CONFIGURACIÓN GENERAL (head) -->
+    <!-- Aquí cambias el título de la pestaña y enlazas Bootstrap y tu CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rentabiliza tus Criptomonedas | Aprende Finanzas</title>
+
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tu archivo CSS personalizado -->
+    <link rel="stylesheet" href="style3Criptomonedas.css">
+</head>
+
+<!-- data-bs-spy: el menú resalta solo la sección donde estás -->
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100" tabindex="0">
+
+    <!-- BLOQUE 2: MENÚ DE NAVEGACIÓN -->
+    <!-- Para agregar un enlace, copia un <li> y cambia el href y el texto -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu-principal sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">💰 Aprende Finanzas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#aprende">Aprende</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bancos">Bancos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#opciones">Rentabiliza</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#multimedia">Multimedia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BLOQUE 3: ENCABEZADO PRINCIPAL (HERO) -->
+    <!-- Aquí cambias el título grande y la frase de abajo -->
+    <header class="hero text-center text-white" id="inicio">
+        <div class="container">
+            <span class="hero-etiqueta">🪙 Versión Criptomonedas</span>
+            <h1 class="display-4 fw-bold mt-3">Opciones para Rentabilizar tus Criptomonedas</h1>
+            <p class="lead mb-0">Descubre las mejores formas de hacer crecer tu inversión en criptoactivos</p>
+        </div>
+    </header>
+
+    <!-- BLOQUE 4: ¿QUÉ ES UNA CRIPTOMONEDA? + CARACTERÍSTICAS -->
+    <!-- Para agregar una característica: copia un <div class="col"> completo y cambia el texto -->
+    <section class="seccion">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="titulo-seccion">¿Qué es una Criptomoneda?</h2>
+                <p class="fs-5 text-muted mx-auto texto-centrado">
+                    Las criptomonedas (o criptodivisas) son activos digitales que utilizan la criptografía para garantizar la seguridad de sus transacciones, controlar la creación de nuevas unidades y verificar la transferencia de valores.
+                </p>
+            </div>
+
+            <h3 class="h3 fw-bold text-center mb-4">Características clave de las criptomonedas</h3>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="ventaja h-100">
+                        <span class="icono">🌐</span>
+                        <h4 class="h5">Descentralización</h4>
+                        <p class="text-muted mb-0">No dependen de ningún banco central, gobierno o institución financiera.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="ventaja h-100">
+                        <span class="icono">⛓️</span>
+                        <h4 class="h5">Tecnología Blockchain</h4>
+                        <p class="text-muted mb-0">Funcionan con un libro mayor público y distribuido que registra todas las operaciones de forma inalterable y transparente.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="ventaja h-100">
+                        <span class="icono">💻</span>
+                        <h4 class="h5">Sin respaldo físico</h4>
+                        <p class="text-muted mb-0">Son monedas virtuales; no existen en formato de papel o metal como los billetes o monedas tradicionales.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="ventaja h-100">
+                        <span class="icono">👛</span>
+                        <h4 class="h5">Se guardan en wallets</h4>
+                        <p class="text-muted mb-0">Los usuarios guardan sus claves y fondos en billeteras digitales de software (calientes) o de hardware (frías).</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dos imágenes lado a lado -->
+            <div class="row g-4 mt-4">
+                <div class="col-md-6 text-center">
+                    <img src="imagenes/pagina3%20fotos/blochain.jpg" alt="Tecnología blockchain" class="img-fluid imagen-principal">
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="imagenes/pagina3%20fotos/criptomonedas.jpg" alt="Criptomonedas" class="img-fluid imagen-principal">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 5: PESTAÑAS (cómo funcionan y tipos principales) -->
+    <!-- Cada pestaña tiene 3 partes que deben llevar el MISMO nombre:
+         el <input id="tab-...">, el <label for="tab-..."> y el contenido "pestana-..." -->
+    <section class="seccion seccion-blanca" id="aprende">
+        <div class="container">
+            <h2 class="titulo-seccion text-center">Aprende sobre Criptomonedas</h2>
+
+            <div class="pestanas mt-4">
+
+                <!-- Botones de las pestañas -->
+                <input type="radio" name="pestanas" id="tab-funcionan" checked>
+                <label for="tab-funcionan">Cómo funcionan</label>
+
+                <input type="radio" name="pestanas" id="tab-tipos">
+                <label for="tab-tipos">Tipos principales</label>
+
+                <!-- Contenido 1: Cómo funcionan -->
+                <div class="contenido-pestana pestana-funcionan">
+                    <h3>Cómo funcionan las criptomonedas</h3>
+                    <p>Conoce los pilares básicos que permiten operar con activos digitales:</p>
+                    <ol>
+                        <li><strong>Punto a punto (P2P):</strong> las transferencias se realizan directamente entre usuarios, sin intermediarios.</li>
+                        <li><strong>Validación:</strong> las transacciones se agrupan en bloques y son verificadas por la red mediante la minería (resolución de complejos problemas matemáticos) o sistemas de <em>staking</em>.</li>
+                        <li><strong>Oferta y demanda:</strong> su valor no está regulado por la política monetaria de un país, sino por la oferta, la demanda y la confianza de la comunidad en el mercado.</li>
+                    </ol>
+                </div>
+
+                <!-- Contenido 2: Tipos principales -->
+                <div class="contenido-pestana pestana-tipos">
+                    <h3>Tipos principales de criptomonedas</h3>
+                    <p>Clasificación de los activos digitales más utilizados en el mercado:</p>
+                    <ul>
+                        <li><strong>Bitcoin (BTC):</strong> creada en 2009 por Satoshi Nakamoto, fue la primera y sigue siendo la más conocida y de mayor capitalización.</li>
+                        <li><strong>Altcoins:</strong> son todas las alternativas a Bitcoin, como <em>Ethereum</em>, <em>Solana</em>, <em>Ripple</em> o <em>Litecoin</em>.</li>
+                        <li><strong>Ethereum (ETH):</strong> plataforma de código abierto que permite crear contratos inteligentes y aplicaciones descentralizadas.</li>
+                        <li><strong>Solana (SOL):</strong> plataforma de código abierto para aplicaciones descentralizadas y contratos inteligentes.</li>
+                        <li><strong>Oro digital (XAU):</strong> el oro físico se puede representar en forma digital mediante tokens respaldados por este metal.</li>
+                        <li><strong>Euro Coin (EURC):</strong> moneda digital basada en el euro, emitida por la empresa Circle.</li>
+                        <li><strong>USD Coin (USDC):</strong> moneda digital basada en el dólar estadounidense, emitida por la empresa Circle.</li>
+                        <li><strong>Stablecoins (monedas estables):</strong> criptomonedas cuyo valor está vinculado a un activo del mundo real, generalmente el dólar, para reducir la volatilidad.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 6: ASPECTOS CLAVE DEL MERCADO (3 tarjetas) -->
+    <!-- Cambia los textos de cada tarjeta según lo que quieras explicar -->
+    <section class="seccion">
+        <div class="container">
+            <h2 class="titulo-seccion text-center">Aspectos Clave del Mercado Cripto</h2>
+
+            <div class="row g-4 mt-2">
+                <div class="col-md-4">
+                    <div class="ventaja h-100">
+                        <span class="icono">🔗</span>
+                        <h3 class="h5">Red descentralizada</h3>
+                        <p class="text-muted mb-0">Las operaciones se registran en bloques verificados sin depender de bancos tradicionales.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="ventaja h-100">
+                        <span class="icono">💡</span>
+                        <h3 class="h5">Formas de participación</h3>
+                        <ul class="text-muted mb-0 ps-3">
+                            <li>Transferencias directas P2P entre billeteras digitales.</li>
+                            <li>Validación de transacciones mediante minería o <em>staking</em>.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="ventaja h-100">
+                        <span class="icono">⚖️</span>
+                        <h3 class="h5">Estabilidad y volatilidad</h3>
+                        <p class="text-muted mb-0">El precio de Bitcoin y las altcoins varía según la oferta y la demanda, mientras que las <em>stablecoins</em> buscan mantener paridad con el dólar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 7: HISTORIA (Bitcoin y Ethereum, fondo oscuro) -->
+    <!-- Para agregar otra criptomoneda: copia un <div class="caja-clara"> completo -->
+    <section class="seccion seccion-oscura" id="historia">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="titulo-seccion text-white">Historia de las criptomonedas más importantes</h2>
+                <p class="text-white-50">Conoce a sus creadores y cómo evolucionaron</p>
+            </div>
+
+            <!-- BITCOIN -->
+            <div class="caja-clara mb-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <h3 class="h2 fw-bold">Bitcoin (BTC)</h3>
+                        <p class="fs-5 text-muted mb-0">
+                            <strong>Bitcoin</strong> nació en enero de 2009 de la mano de <strong>Satoshi Nakamoto</strong> como la primera moneda digital descentralizada capaz de funcionar sin bancos ni gobiernos. Su historia resume su evolución desde un experimento de programación hasta un activo financiero global.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <img src="imagenes/pagina3%20fotos/Satoshi%20Nakamoto.jpg" alt="Satoshi Nakamoto" class="img-fluid foto-creador">
+                    </div>
+                </div>
+
+                <!-- Línea de tiempo: copia un <div class="etapa"> para agregar una etapa -->
+                <div class="linea-tiempo mt-4">
+                    <div class="etapa">
+                        <strong>Creación y lanzamiento (2008–2009)</strong>
+                        <p>Tras la crisis financiera de 2008, Nakamoto publicó el documento técnico de Bitcoin con un límite de 21 millones de monedas. El 3 de enero de 2009 entró en funcionamiento la red con el minado del primer bloque.</p>
+                    </div>
+                    <div class="etapa">
+                        <strong>Primer uso comercial (2010)</strong>
+                        <p>El 22 de mayo de 2010 se realizó la primera compra física documentada al pagar 10.000 BTC por dos pizzas, evento conocido hoy como el <em>Bitcoin Pizza Day</em>.</p>
+                    </div>
+                    <div class="etapa">
+                        <strong>Expansión y primeras crisis (2011–2016)</strong>
+                        <p>Nakamoto desapareció en 2011 dejando el código a la comunidad. La red sobrevivió al colapso de la mayor plataforma de intercambio de la época (Mt. Gox en 2014) y ejecutó sus primeros <em>halvings</em> para reducir la emisión de nuevas monedas.</p>
+                    </div>
+                    <div class="etapa">
+                        <strong>Adopción masiva e institucional (2017–2026)</strong>
+                        <p>El precio atrajo atención mundial en 2017 al acercarse a los 20.000 dólares. En 2021 El Salvador lo adoptó como moneda de curso legal, y entre 2024 y 2025 la llegada de fondos de inversión institucionales (ETF) impulsó su cotización por encima de los 100.000 dólares.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ETHEREUM -->
+            <div class="caja-clara">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <h3 class="h2 fw-bold">Ethereum (ETH)</h3>
+                        <p class="fs-5 text-muted mb-0">
+                            <strong>Ethereum</strong> nació en 2015 de la mano de <strong>Vitalik Buterin</strong> como una plataforma de programación descentralizada que permite crear contratos inteligentes y aplicaciones descentralizadas (DApps). Pasó de ser un concepto inicial a una de las plataformas más importantes del ecosistema cripto.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-center">
+                        <img src="imagenes/pagina3%20fotos/Vitalik%20Buterin.jpg" alt="Vitalik Buterin" class="img-fluid foto-creador">
+                    </div>
+                </div>
+
+                <div class="linea-tiempo mt-4">
+                    <div class="etapa">
+                        <strong>Propuesta y lanzamiento (2013–2015)</strong>
+                        <p>Vitalik Buterin publicó el documento técnico en 2013 para crear una cadena de bloques programable. El 30 de julio de 2015 entró en funcionamiento la red oficial introduciendo los contratos inteligentes (<em>smart contracts</em>).</p>
+                    </div>
+                    <div class="etapa">
+                        <strong>Bifurcación y auge de proyectos (2016–2020)</strong>
+                        <p>Tras el incidente de <em>The DAO</em> en 2016, la red se dividió entre Ethereum (ETH) y Ethereum Classic (ETC). Durante estos años se consolidó como la base de las finanzas descentralizadas (DeFi) y los NFT.</p>
+                    </div>
+                    <div class="etapa">
+                        <strong>Actualización The Merge (2022)</strong>
+                        <p>En septiembre de 2022 Ethereum abandonó la minería tradicional y migró al sistema de Prueba de Participación (<em>Proof of Stake</em>), reduciendo su consumo energético en más de un 99 % y habilitando el <em>staking</em>.</p>
+                    </div>
+                    <div class="etapa">
+                        <strong>Escalabilidad e inversión institucional (2024–2026)</strong>
+                        <p>Mejoras técnicas como <em>Dencun</em> y <em>Pectra</em> redujeron los costos de transacción en sus redes secundarias, mientras la aprobación de fondos cotizados (ETF) consolidó a ETH como el segundo mayor activo digital.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 8: BANCOS Y SUGERENCIAS (2 columnas) -->
+    <!-- Para agregar un banco o una sugerencia, copia un <div class="item-banco"> -->
+    <section class="seccion" id="bancos">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="titulo-seccion">Bancos y Plataformas para Comprar Cripto</h2>
+                <p class="text-muted">Para comprar o invertir en activos digitales de forma segura desde Colombia, conoce las entidades y aplicaciones conectadas junto con consejos clave para proteger tu dinero.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Columna izquierda: bancos y apps -->
+                <div class="col-md-6">
+                    <div class="caja-clara h-100 caja-borde">
+                        <h3 class="h4 mb-3">🏦 Bancos y Apps Conectadas</h3>
+                        <p class="text-muted">Los neobancos y aplicaciones digitales facilitan pasar pesos colombianos a criptomonedas:</p>
+
+                        <div class="item-banco">
+                            <strong>Lulo Bank / Lulo X:</strong> permiten transferir directamente desde tus ahorros o mediante llaves inmediatas para comprar USDC, Bitcoin y Ethereum.
+                        </div>
+                        <div class="item-banco">
+                            <strong>Bancolombia / Wenia:</strong> ofrecen conexión directa desde tu cuenta bancaria o PSE para adquirir activos digitales de forma regulada.
+                        </div>
+                        <div class="item-banco">
+                            <strong>Bitso / Littio:</strong> plataformas especializadas para comprar criptoactivos principales y ahorrar en dólares digitales (USDC).
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: sugerencias -->
+                <div class="col-md-6">
+                    <div class="caja-clara h-100 caja-borde">
+                        <h3 class="h4 mb-3">💡 Sugerencias para Invertir</h3>
+                        <p class="text-muted">Sigue estas recomendaciones antes de transferir dinero desde tu banco a criptoactivos:</p>
+
+                        <div class="item-banco">
+                            <strong>Usa canales oficiales y PSE:</strong> realiza tus recargas únicamente desde aplicaciones verificadas y transferencias directas para evitar estafas.
+                        </div>
+                        <div class="item-banco">
+                            <strong>Empieza con monedas estables (USDC):</strong> si buscas menor riesgo, convierte primero tus pesos a dólares digitales antes de invertir en monedas volátiles como Bitcoin.
+                        </div>
+                        <div class="item-banco">
+                            <strong>Activa la seguridad en dos pasos:</strong> protege siempre tus cuentas bancarias y billeteras digitales con verificación adicional y claves seguras.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 9: OPCIONES PARA RENTABILIZAR (4 tarjetas con imagen al lado) -->
+    <!-- Para agregar una opción: copia un <div class="col-lg-6"> completo y cambia imagen, título y textos -->
+    <section class="seccion seccion-blanca" id="opciones">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="titulo-seccion">Opciones para rentabilizar tus criptomonedas</h2>
+                <p class="text-muted">Descubre más sobre cada opción para poner a trabajar tus activos digitales.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Opción 1 -->
+                <div class="col-lg-6">
+                    <div class="card tarjeta-opcion h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-4">
+                                <img src="imagenes/pagina3%20fotos/Portafolio%20Cripto%20Diversificado.jpg" alt="Portafolio Cripto Diversificado">
+                            </div>
+                            <div class="col-sm-8">
+                                <div class="card-body">
+                                    <h3 class="h5 fw-bold">Portafolio Cripto Diversificado</h3>
+                                    <p class="text-muted small">Diversifica tu inversión en criptomonedas a través de la exposición en criptoactivos principales y derivados de cobertura.</p>
+                                    <ul class="small text-secondary ps-3 mb-0">
+                                        <li><strong>Exposición diversificada:</strong> combina activos líderes del mercado digital.</li>
+                                        <li><strong>Cobertura de riesgo:</strong> utiliza derivados financieros para proteger el capital.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Opción 2 -->
+                <div class="col-lg-6">
+                    <div class="card tarjeta-opcion h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-4">
+                                <img src="imagenes/pagina3%20fotos/Staking%20a%20Plazo%20Fijo.jpg" alt="Staking a Plazo Fijo">
+                            </div>
+                            <div class="col-sm-8">
+                                <div class="card-body">
+                                    <h3 class="h5 fw-bold">Staking a Plazo Fijo</h3>
+                                    <p class="text-muted small">Recibe rendimientos frecuentes en tus criptoactivos a largo y mediano plazo.</p>
+                                    <ul class="small text-secondary ps-3 mb-0">
+                                        <li><strong>Plazos fijos:</strong> periodos definidos a mediano y largo plazo.</li>
+                                        <li><strong>Rendimientos frecuentes:</strong> pagos periódicos sobre tus criptomonedas.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Opción 3 -->
+                <div class="col-lg-6">
+                    <div class="card tarjeta-opcion h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-4">
+                                <img src="imagenes/pagina3%20fotos/Cripto%20Renta%20Estable.jpg" alt="Cripto Renta Estable">
+                            </div>
+                            <div class="col-sm-8">
+                                <div class="card-body">
+                                    <h3 class="h5 fw-bold">Cripto Renta Estable</h3>
+                                    <p class="text-muted small">Alcanza una rentabilidad estable en <em>stablecoins</em> para tu empresa o finanzas personales a mediano o largo plazo.</p>
+                                    <ul class="small text-secondary ps-3 mb-0">
+                                        <li><strong>Monedas estables:</strong> respaldado en activos vinculados al dólar estadounidense.</li>
+                                        <li><strong>Uso personal o empresarial:</strong> diseñado para metas a mediano y largo plazo.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Opción 4 -->
+                <div class="col-lg-6">
+                    <div class="card tarjeta-opcion h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-sm-4">
+                                <img src="imagenes/pagina3%20fotos/Cripto%20Excedentes%20Flex.jpg" alt="Cripto Excedentes Flex">
+                            </div>
+                            <div class="col-sm-8">
+                                <div class="card-body">
+                                    <h3 class="h5 fw-bold">Cripto Excedentes Flex</h3>
+                                    <p class="text-muted small">Cede la administración de tus activos digitales a nuestro equipo. Capitaliza tus criptos sin plazos forzosos.</p>
+                                    <ul class="small text-secondary ps-3 mb-0">
+                                        <li><strong>Administración delegada:</strong> gestión a cargo de un equipo especializado.</li>
+                                        <li><strong>Sin plazos forzosos:</strong> disponibilidad flexible de tus fondos digitales.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Aviso de riesgo -->
+            <p class="aviso text-center mt-4 mb-0">
+                ⚠️ Las criptomonedas son activos volátiles y no cuentan con seguro de depósitos. Invierte solo dinero que estés dispuesto a arriesgar.
+            </p>
+        </div>
+    </section>
+
+    <!-- BLOQUE 10: ENLACES A OTRAS PÁGINAS (multimedia) -->
+    <!-- Para agregar otro botón, copia una línea <a> y cambia el href y el texto -->
+    <section class="seccion" id="multimedia">
+        <div class="container text-center">
+            <h2 class="titulo-seccion">Recursos Multimedia del Proyecto</h2>
+            <p class="text-muted mb-4">Sigue aprendiendo con nuestros audios y videos</p>
+            <a href="Audios.html" class="btn btn-volver btn-lg m-1">🎧 Audios</a>
+            <a href="videos.html" class="btn btn-volver btn-lg m-1">🎬 Videos</a>
+            <a href="index.html" class="btn btn-contorno-oscuro btn-lg m-1">🏠 Página principal</a>
+        </div>
+    </section>
+
+    <!-- BLOQUE 11: CONTACTO -->
+    <section class="seccion seccion-blanca" id="contacto">
+        <div class="container text-center">
+            <h2 class="titulo-seccion">Contáctanos</h2>
+            <p class="text-muted mb-4">Si deseas más información sobre nuestros productos financieros, no dudes en contactarnos.</p>
+            <div class="tarjeta-contacto mx-auto">
+                <p class="mb-2"><strong>Carrera:</strong> Programación en Sistemas Informáticos</p>
+                <p class="mb-0"><strong>Nombre:</strong> Yeimer Adrian Gembuel Pissó</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOQUE 12: PIE DE PÁGINA -->
+    <footer class="pie text-center text-white py-4">
+        <p class="mb-0">AUTOR: YEIMER ADRIAN GEMBUEL PISSO </p>
+    </footer>
+
+    <!-- BLOQUE 13: SCRIPT DE BOOTSTRAP -->
+    <!-- Sin esto el menú del celular y el resaltado automático NO funcionan -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

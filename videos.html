@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- BLOQUE 1: CONFIGURACIÓN GENERAL (head) -->
+    <!-- Aquí cambias el título de la pestaña y enlazas Bootstrap y tu CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos | Aprende Finanzas</title>
+
+    <!-- Bootstrap 5.3.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tu archivo CSS personalizado -->
+    <link rel="stylesheet" href="stylevideo.css">
+</head>
+<body>
+
+    <!-- BLOQUE 2: MENÚ DE NAVEGACIÓN -->
+    <!-- Para agregar otra página, copia un <li> y cambia el href y el texto -->
+    <nav class="navbar navbar-expand-lg navbar-dark menu-principal sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">💰 Aprende Finanzas Version Videos</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <!-- La clase "active" marca la página donde estás -->
+                    <li class="nav-item"><a class="nav-link active" href="videos.html">Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Audios.html">Audios</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BLOQUE 3: ENCABEZADO PRINCIPAL (HERO) -->
+    <!-- Aquí cambias el título grande y la frase de abajo -->
+    <header class="hero text-center text-white">
+        <div class="container">
+            <span class="hero-etiqueta">🎬 Biblioteca de videos</span>
+            <h1 class="display-4 fw-bold mt-3">Ahorrar</h1>
+            <p class="lead mb-0">Mira, aprende y haz crecer tus ahorros</p>
+        </div>
+    </header>
+
+    <!-- BLOQUE 4: LISTA DE VIDEOS (tarjetas) -->
+    <!-- Para agregar un video nuevo: copia una columna <div class="col"> completa,
+         cambia el número, el título, la descripción y el src del video -->
+    <main class="container seccion-videos">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Contenido de la página de videos</h2>
+            <p class="text-muted">Elige un video y presiona play ▶</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+            <!-- VIDEO 1 -->
+            <div class="col">
+                <div class="card tarjeta-video h-100">
+                    <!-- ratio ratio-16x9 hace que el video siempre mantenga su proporción -->
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="video/video1.mp4" type="video/mp4">
+                            Tu navegador no soporta el reproductor de video.
+                        </video>
+                    </div>
+                    <div class="card-body">
+                        <span class="numero-video">1</span>
+                        <h3 class="h5 card-title mt-3">Video 1</h3>
+                        <p class="card-text text-muted">Contenido del video 1.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIDEO 2 -->
+            <div class="col">
+                <div class="card tarjeta-video h-100">
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="video/video2.mp4" type="video/mp4">
+                            Tu navegador no soporta el reproductor de video.
+                        </video>
+                    </div>
+                    <div class="card-body">
+                        <span class="numero-video">2</span>
+                        <h3 class="h5 card-title mt-3">Video 2</h3>
+                        <p class="card-text text-muted">Contenido del video 2.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIDEO 3 -->
+            <div class="col">
+                <div class="card tarjeta-video h-100">
+                    <div class="ratio ratio-16x9">
+                        <video controls preload="metadata">
+                            <source src="video/video3.mp4" type="video/mp4">
+                            Tu navegador no soporta el reproductor de video.
+                        </video>
+                    </div>
+                    <div class="card-body">
+                        <span class="numero-video">3</span>
+                        <h3 class="h5 card-title mt-3">Video 3</h3>
+                        <p class="card-text text-muted">Contenido del video 3.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BLOQUE 5: BOTÓN PARA VOLVER AL INICIO -->
+        <div class="text-center mt-5">
+            <a href="index.html" class="btn btn-volver btn-lg">🏠 Ir a la página principal</a>
+        </div>
+    </main>
+
+    <!-- BLOQUE 6: PIE DE PÁGINA -->
+    <!-- Cambia el texto por tu nombre o el de tu proyecto -->
+    
+    <!-- BLOQUE 10: PIE DE PÁGINA -->
+    <footer class="pie text-center text-white py-4">
+        <p class="mb-0">AUTOR: YEIMER ADRIAN GEMBUEL PISSO </p>
+    </footer>
+
+    <!-- BLOQUE 7: SCRIPT DE BOOTSTRAP -->
+    <!-- Sin esto el botón del menú en celular NO funciona -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
